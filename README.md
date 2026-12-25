@@ -1,6 +1,6 @@
-# CardCull
+# FromCamera
 
-Support page and privacy policy for CardCull, a photo culling app for iPhone and iPad.
+Support page and privacy policy for FromCamera, a photo culling app for iPhone and iPad.
 
-- [Support](https://ulyssevanduinen.github.io/cardcull/)
-- [Privacy policy](https://ulyssevanduinen.github.io/cardcull/privacy.html)
+- [Support](https://ulyssevanduinen.github.io/fromcamera/)
+- [Privacy policy](https://ulyssevanduinen.github.io/fromcamera/privacy.html)
